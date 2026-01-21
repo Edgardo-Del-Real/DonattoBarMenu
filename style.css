@@ -1,0 +1,50 @@
+/* Ocultar Scrollbar */
+.no-scrollbar::-webkit-scrollbar { display: none; }
+.no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+
+/* Animaciones simples */
+@keyframes fadeInUp { 
+    from { opacity: 0; transform: translateY(15px); } 
+    to { opacity: 1; transform: translateY(0); } 
+}
+
+/* BOTONES DE NAVEGACIÓN */
+.nav-btn {
+    background-color: transparent;
+    color: #666666; /* Texto gris oscuro inactivo */
+    font-family: 'Oswald', sans-serif;
+    font-weight: 700; /* Bold */
+    font-size: 0.75rem; /* 12px */
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    padding: 0.5rem 1.25rem;
+    border-radius: 9999px; /* Full rounded */
+    transition: all 0.2s ease;
+}
+
+/* Hover sutil inactivo */
+.nav-btn:hover:not(.active) {
+    color: #ffffff;
+    background-color: #1a1a1a;
+}
+
+/* Estado Activo: Bloque naranja sólido, sin brillo externo */
+.nav-btn.active {
+    background-color: #FF5500;
+    color: #000000; /* Texto negro para máximo contraste sobre naranja */
+}
+
+/* Estilo para los Títulos de Sección (Más limpios) */
+.section-title {
+    font-family: 'Oswald', sans-serif;
+    font-weight: 700;
+    font-size: 1.5rem; /* 24px */
+    color: #ffffff;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    margin-bottom: 1rem;
+    padding-bottom: 0.5rem;
+    /* Línea sutil naranja debajo en lugar de borde grueso al lado */
+    border-bottom: 2px solid rgba(255, 85, 0, 0.5); 
+    display: inline-block;
+}

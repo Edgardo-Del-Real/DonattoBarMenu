@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="es" class="scroll-smooth select-none"> <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Donatto Bar | Menú Digital</title>
+    
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="tailwind.config.js"></script>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600&family=Oswald:wght@500;700&display=swap" rel="stylesheet">
+        
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="bg-black text-gray-300 font-sans antialiased pb-0 overflow-x-hidden selection:bg-donatto-primary/20 selection:text-white">
+
+    <header class="relative h-[60vh] w-full overflow-hidden flex items-end justify-center pb-12">
+        <div class="absolute inset-0 w-full h-full z-0">
+             <img src="https://images.unsplash.com/photo-1514933651103-005eec06c04b?q=80&w=1974&auto=format&fit=crop" alt="Donatto Bar Ambiente" class="w-full h-full object-cover grayscale-[30%]">
+             <div class="absolute inset-0 bg-black/85"></div>
+             <div class="absolute bottom-0 left-0 w-full h-32 bg-gradient-to-t from-black to-transparent"></div>
+        </div>
+
+        <div class="relative z-10 text-center px-6 flex flex-col items-center animate-[fadeInUp_0.8s_ease-out]">
+            <h1 class="font-display font-bold text-6xl md:text-8xl text-white uppercase tracking-tighter mb-3 drop-shadow-lg">
+                DONATTO
+            </h1>
+            
+            <div class="flex items-center gap-4 opacity-90 mb-6">
+                <span class="h-[1px] w-12 bg-white/30"></span>
+                <span class="text-white text-xs font-bold tracking-[0.5em] uppercase">NIGHTLIFE & DRINKS</span>
+                <span class="h-[1px] w-12 bg-white/30"></span>
+            </div>
+        </div>
+    </header>
+
+    <nav class="sticky top-0 z-50 bg-black/95 backdrop-blur-md border-b border-white/10 shadow-xl py-3" id="navbar-container">
+        <div class="relative max-w-3xl mx-auto">
+            <div class="absolute left-0 top-0 bottom-0 w-6 bg-gradient-to-r from-black to-transparent z-10 pointer-events-none"></div>
+            <div class="absolute right-0 top-0 bottom-0 w-6 bg-gradient-to-l from-black to-transparent z-10 pointer-events-none"></div>
+            
+            <ul class="flex overflow-x-auto gap-1 px-4 no-scrollbar relative z-0 snap-x items-center justify-start md:justify-center" id="nav-tabs">
+                </ul>
+        </div>
+    </nav>
+
+    <main class="max-w-3xl mx-auto px-3 pt-8 min-h-[60vh] pb-24 relative z-20" id="main-content">
+        <div class="flex justify-center items-center py-20">
+            <div class="animate-spin rounded-full h-8 w-8 border-t-2 border-b-2 border-donatto-primary"></div>
+        </div>
+    </main>
+
+    <footer class="bg-[#050505] border-t border-white/5 relative mt-auto z-20 overflow-hidden pb-8">
+        <div class="max-w-3xl mx-auto px-6 py-12 relative z-10 flex flex-col items-center text-center">
+                
+            <h2 class="font-display font-bold text-3xl text-white mb-2 tracking-tighter">DONATTO</h2>
+            <p class="text-gray-500 text-xs uppercase tracking-widest mb-6">Gral. Urquiza 212 — Colón, ER</p>
+
+            <a href="https://www.instagram.com/donattobar" target="_blank" class="group relative overflow-hidden rounded-full bg-[#111] border border-white/10 px-8 py-3 transition-all hover:bg-[#161616] hover:border-donatto-primary/30">
+                <div class="flex items-center gap-3">
+                    <svg class="w-5 h-5 text-gray-300 group-hover:text-white transition-colors" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.163 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
+                    <span class="font-bold text-white text-sm tracking-widest">SEGUINOS</span>
+                </div>
+            </a>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
